@@ -1,12 +1,12 @@
 cask "dbmind" do
-  version "1.2.33"
+  version "2.4.2"
 
   on_arm do
-    sha256 "67d6dc28583e8354e35d9bb4f0e84a1ab77d7daedf9ae6b4e1c74812f09617f0"
+    sha256 "a38747187d0ec2d0f3e23a091a0dcbbe6ebdbccccc39816453242db8c22ccbf8"
     url "https://github.com/rick-works/dbmind/releases/download/v#{version}/DBmind_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "1879aee2a59a8a622ffc1c2de214009ded77e366867bdfc0e79f432b9b407754"
+    sha256 "4d6d4d9347b89f8aa860445f4af2e42d3d0c1db0c15e79a083e5dc35b19cfa4e"
     url "https://github.com/rick-works/dbmind/releases/download/v#{version}/DBmind_#{version}_x64.dmg"
   end
 
