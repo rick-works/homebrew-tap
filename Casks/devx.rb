@@ -1,12 +1,12 @@
 cask "devx" do
-  version "3.2.5"
+  version "3.2.6"
 
   on_arm do
-    sha256 "ac5c08de0051c079eb1696c513fd176d8de8363281cd1dc05763d0b02a8bb992"
+    sha256 "50b8e189c5f2719311da1465afca8d484f0388845f6ded620d635fc058a584ea"
     url "https://github.com/rick-works/devx/releases/download/v#{version}/DevX_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "c5c748717354ff04786215f06662f04d20d014b68b166a80c56aebda4102fc63"
+    sha256 "72234fcebb8d3b93de43257ab45b08b9bb60e66c2b06ef1b9fa3936adc9cdf06"
     url "https://github.com/rick-works/devx/releases/download/v#{version}/DevX_#{version}_x64.dmg"
   end
 
